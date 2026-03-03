@@ -1,0 +1,49 @@
+{
+  "selection_rate_group_0": {
+    "z_stat": 1.8551787813857266,
+    "p_value": 0.0635707006656081,
+    "baseline_rate": 0.44243421052631576,
+    "shifted_rate": 0.4951923076923077,
+    "drift_detected": false
+  },
+  "selection_rate_group_1": {
+    "z_stat": 2.1465296195462575,
+    "p_value": 0.031830748255856633,
+    "baseline_rate": 0.6587837837837838,
+    "shifted_rate": 0.7170138888888888,
+    "drift_detected": true
+  },
+  "tpr_group_0": {
+    "z_stat": 2.375051638772356,
+    "p_value": 0.017546495238470294,
+    "baseline_rate": 0.6131386861313869,
+    "shifted_rate": 0.7090909090909091,
+    "drift_detected": true
+  },
+  "tpr_group_1": {
+    "z_stat": 0.7130230027220497,
+    "p_value": 0.47583152320695943,
+    "baseline_rate": 0.7859154929577464,
+    "shifted_rate": 0.806378132118451,
+    "drift_detected": false
+  },
+  "fpr_group_0": {
+    "z_stat": 0.6821942537610666,
+    "p_value": 0.49511612768310354,
+    "baseline_rate": 0.3023952095808383,
+    "shifted_rate": 0.32664756446991405,
+    "drift_detected": false
+  },
+  "fpr_group_1": {
+    "z_stat": -0.7054126084540477,
+    "p_value": 0.48055349979122663,
+    "baseline_rate": 0.46835443037974683,
+    "shifted_rate": 0.4306569343065693,
+    "drift_detected": false
+  },
+  "alpha": 0.05,
+  "summary": {
+    "num_significant": 2,
+    "any_drift": true
+  }
+}

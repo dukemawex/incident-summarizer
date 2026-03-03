@@ -1,0 +1,26 @@
+{
+  "baseline": {
+    "demographic_parity_difference": 0.216349573257468,
+    "equalized_odds_difference": 0.17277680682635954,
+    "components": {
+      "selection_rate_group_0": 0.44243421052631576,
+      "selection_rate_group_1": 0.6587837837837838,
+      "tpr_group_0": 0.6131386861313869,
+      "tpr_group_1": 0.7859154929577464,
+      "fpr_group_0": 0.3023952095808383,
+      "fpr_group_1": 0.46835443037974683
+    }
+  },
+  "shifted": {
+    "demographic_parity_difference": 0.22182158119658113,
+    "equalized_odds_difference": 0.10400936983665526,
+    "components": {
+      "selection_rate_group_0": 0.4951923076923077,
+      "selection_rate_group_1": 0.7170138888888888,
+      "tpr_group_0": 0.7090909090909091,
+      "tpr_group_1": 0.806378132118451,
+      "fpr_group_0": 0.32664756446991405,
+      "fpr_group_1": 0.4306569343065693
+    }
+  }
+}

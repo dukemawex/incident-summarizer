@@ -1,0 +1,25 @@
+{
+  "retrieval_system": "tavily-compatible-offline",
+  "sources": [
+    {
+      "title": "Fairlearn: Demographic Parity",
+      "url": "https://fairlearn.org/main/user_guide/assessment/common_fairness_metrics.html#demographic-parity",
+      "definition": "Demographic parity requires equal selection rates across sensitive groups."
+    },
+    {
+      "title": "Fairlearn: Equalized Odds",
+      "url": "https://fairlearn.org/main/user_guide/assessment/common_fairness_metrics.html#equalized-odds",
+      "definition": "Equalized odds requires equal true positive and false positive rates across sensitive groups."
+    },
+    {
+      "title": "NIST AI RMF 1.0",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "definition": "Risk management guidance including governance and measurement considerations for trustworthy AI."
+    },
+    {
+      "title": "Google Model Cards",
+      "url": "https://arxiv.org/abs/1810.03993",
+      "definition": "Model card framework for transparent model reporting and limitations."
+    }
+  ]
+}
