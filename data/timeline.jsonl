@@ -1,0 +1,6 @@
+{"t": "2026-12-21T14:00:00Z", "kind": "symptom", "msg": "checkout error rate spikes to 12%"}
+{"t": "2026-12-21T13:58:00Z", "kind": "change", "msg": "deployed payments-service v2.1.0"}
+{"t": "2026-12-21T14:06:00Z", "kind": "alert", "msg": "PagerDuty: SEV-2 checkout errors"}
+{"t": "2026-12-21T14:18:00Z", "kind": "action", "msg": "rolled back payments-service to v2.0.9"}
+{"t": "2026-12-21T14:31:00Z", "kind": "note", "msg": "error rate recovering"}
+{"t": "2026-12-21T14:40:00Z", "kind": "resolved", "msg": "checkout error rate back to baseline"}
